@@ -1,0 +1,39 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  /* display: flex;
+  align-items: center;
+ justify-content: center;
+  height: 100vh; */
+}
+.red{
+  height: 100px;
+  width: 100px;
+  background:orangered;
+}
+.grey{
+  height: 100px;
+  width: 100px;
+  background:grey;
+}
+.aqua{
+  height: 100px;
+  width: 100px;
+  background:aqua;
+}
+.green{
+  height: 100px;
+  width: 100px;
+  background:green;
+}
+.container {
+  width: 100%;
+  height: 1000px;
+  margin-bottom: 20px;
+   display: flex;
+  align-items: center;
+ justify-content: center;
+  /* height: 100vh; */
+}
